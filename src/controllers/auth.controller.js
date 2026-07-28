@@ -36,7 +36,7 @@ const getMe = async (req, res) => {
     const user = await getAuthenticatedUser(req.user.user_id);
 
     res.status(200).json({
-      message: 'Usuario autenticado con éxito.',
+      message: 'El Usuario fue registrado con éxito.',
       data: user
     });
   } catch (error) {
